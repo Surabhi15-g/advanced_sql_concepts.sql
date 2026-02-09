@@ -1,0 +1,28 @@
+# Advanced SQL Concepts Project
+
+This repository demonstrates important SQL concepts with clear and practical examples.
+
+## 📌 Topics Covered
+- Stored Procedures
+- User Defined Functions
+- Triggers (BEFORE INSERT, AFTER UPDATE)
+- Subqueries
+- Views
+- Indexes (CREATE INDEX, DROP INDEX)
+- Database Normalization (1NF, 2NF, 3NF)
+
+## 🛠 Tools Used
+- MySQL / SQL
+
+## 🎯 Objective
+To understand how advanced SQL features help in:
+- Automating database actions
+- Improving query performance
+- Reducing data redundancy
+- Writing clean and reusable SQL code
+
+## 📂 Files
+- `advanced_sql_concepts.sql` – contains all SQL implementations
+
+## 👩‍💻 Author
+Surabi
